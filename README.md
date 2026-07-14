@@ -12,9 +12,9 @@
 
 | Project | Description |
 |---|---|
-| [**Forest Fire Detection (CNN + ResNet-50)**](https://github.com/krishna-krishna-26/forest-fire-detection-cnn) | Deep-learning image classifier that detects fire vs. no-fire using ResNet-50 transfer learning. MCA final-semester project, awarded the O grade (Outstanding). |
-| [**StudentApi (ASP.NET Core)**](https://github.com/krishna-krishna-26/StudentApi) | RESTful CRUD Web API with EF Core, AutoMapper, and FluentValidation, built on a layered Controller → Service → Repository architecture. |
-| [**Credit Card Fraud Detection**](https://github.com/krishna-krishna-26/credit-card-fraud-detection-randomforest) | Random Forest classifier for fraud detection on an imbalanced dataset, using SMOTE for class balancing and a full precision/recall/F1 evaluation. |
+| [**Forest Fire Detection (CNN + ResNet-50)**](https://github.com/krishna-chandra-dolai/forest-fire-detection-cnn) | Deep-learning image classifier that detects fire vs. no-fire using ResNet-50 transfer learning. MCA final-semester project, awarded the O grade (Outstanding). |
+| [**StudentApi (ASP.NET Core)**](https://github.com/krishna-chandra-dolai/StudentApi) | RESTful CRUD Web API with EF Core, AutoMapper, and FluentValidation, built on a layered Controller → Service → Repository architecture. |
+| [**Credit Card Fraud Detection**](https://github.com/krishna-chandra-dolai/credit-card-fraud-detection-randomforest) | Random Forest classifier for fraud detection on an imbalanced dataset, using SMOTE for class balancing and a full precision/recall/F1 evaluation. |
 
 ---
 
@@ -39,4 +39,4 @@
 
 - 📧 [krishnadolai1411@gmail.com](mailto:krishnadolai1411@gmail.com)
 - 💼 [LinkedIn](https://linkedin.com/in/krishna-chandra-dolai)
-- 💻 [GitHub](https://github.com/krishna-krishna-26)
+- 💻 [GitHub](https://github.com/krishna-chandra-dolai)
