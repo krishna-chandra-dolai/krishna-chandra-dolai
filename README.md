@@ -2,7 +2,7 @@
 
 **MCA graduate** (First Class with Distinction) from Andhra University, focused on **Machine Learning, Deep Learning, and backend development** with Python and ASP.NET Core. I enjoy building end-to-end projects — from data preprocessing and model training to clean, documented APIs.
 
-- 🎓 Master of Computer Applications, Andhra University (Aug 2024) — CGPA 7.74
+- 🎓 Master of Computer Applications, Andhra University (Aug 2024)
 - 🔭 Interests: applied ML/DL, computer vision, and building well-structured backend services
 - 📫 Reach me: [krishnadolai1411@gmail.com](mailto:krishnadolai1411@gmail.com)
 
