@@ -1,42 +1,39 @@
-# Hi, I'm Krishna Chandra Dolai 👋
+# Krishna Chandra Dolai
 
-**MCA graduate** (First Class with Distinction) from Andhra University, focused on **Machine Learning, Deep Learning, and backend development** with Python and ASP.NET Core. I enjoy building end-to-end projects — from data preprocessing and model training to clean, documented APIs.
+MCA graduate (First Class with Distinction) from Andhra University, focused on applied machine learning, computer vision, and ASP.NET Core backend development.
 
-- 🎓 Master of Computer Applications, Andhra University (Aug 2024)
-- 🔭 Interests: applied ML/DL, computer vision, and building well-structured backend services
-- 📫 Reach me: [krishnadolai1411@gmail.com](mailto:krishnadolai1411@gmail.com)
+- Master of Computer Applications, Andhra University (August 2024)
+- Email: [krishnadolai1411@gmail.com](mailto:krishnadolai1411@gmail.com)
+- LinkedIn: [linkedin.com/in/krishna-chandra-dolai](https://linkedin.com/in/krishna-chandra-dolai)
 
----
+## Featured projects
 
-## 🚀 Projects
+### Forest Fire Detection using ResNet-50
 
-| Project | Description |
-|---|---|
-| [**Forest Fire Detection (CNN + ResNet-50)**](https://github.com/krishna-chandra-dolai/forest-fire-detection-cnn) | Deep-learning image classifier that detects fire vs. no-fire using ResNet-50 transfer learning. MCA final-semester project, awarded the O grade (Outstanding). |
-| [**StudentApi (ASP.NET Core)**](https://github.com/krishna-chandra-dolai/StudentApi) | RESTful CRUD Web API with EF Core, AutoMapper, and FluentValidation, built on a layered Controller → Service → Repository architecture. |
-| [**Credit Card Fraud Detection**](https://github.com/krishna-chandra-dolai/credit-card-fraud-detection-randomforest) | Random Forest classifier for fraud detection on an imbalanced dataset, using SMOTE for class balancing and a full precision/recall/F1 evaluation. |
+MCA final-semester image-classification project using Python, TensorFlow/Keras, and ResNet-50 transfer learning. The project received an O grade (Outstanding, 14 credits) at Andhra University College of Engineering (A). The graded report records 95.80% test accuracy, 96.00% validation accuracy, and 99% precision / 95% recall / 97% F1 for the Fire class.
 
----
+[Repository](https://github.com/krishna-chandra-dolai/forest-fire-detection-cnn) | [Technical details](https://github.com/krishna-chandra-dolai/forest-fire-detection-cnn/blob/main/docs/project-details.md)
 
-## 🛠️ Skills
+### StudentApi
+
+RESTful CRUD API built with ASP.NET Core Web API (.NET 10), C#, Entity Framework Core with SQLite code-first migrations, AutoMapper, FluentValidation, and Swagger/OpenAPI. It follows a Controller -> Service -> Repository architecture.
+
+[Repository](https://github.com/krishna-chandra-dolai/StudentApi)
+
+### Credit Card Fraud Detection
+
+Python/scikit-learn project for imbalanced fraud classification using preprocessing, SMOTE, Logistic Regression, and Random Forest. The repository explicitly distinguishes its historical SMOTE-balanced notebook results from evaluation on the untouched supplied test distribution.
+
+[Repository](https://github.com/krishna-chandra-dolai/credit-card-fraud-detection-randomforest)
+
+## Technical skills demonstrated in repositories
 
 - **Languages:** Python, C#, SQL, JavaScript
-- **Machine Learning / DL:** Machine Learning, Deep Learning, CNNs, transfer learning (ResNet-50), scikit-learn, TensorFlow / Keras
-- **Backend:** ASP.NET Core, Entity Framework Core, RESTful APIs
-- **Web:** HTML, CSS, JavaScript
-- **Tools:** Git, Jupyter Notebook
+- **Machine learning:** TensorFlow, Keras, scikit-learn, CNNs, ResNet-50 transfer learning, imbalanced classification
+- **Backend:** ASP.NET Core, Entity Framework Core, REST APIs, SQLite
+- **Engineering tools:** Git, Jupyter Notebook, Swagger/OpenAPI
 
----
+## Certifications
 
-## 📜 Certifications
-
-- **Career Essentials in Generative AI** — Microsoft & LinkedIn (Jun 2024)
-- **Data Science 101** — IBM Cognitive Class (Nov 2024)
-
----
-
-## 📫 Connect
-
-- 📧 [krishnadolai1411@gmail.com](mailto:krishnadolai1411@gmail.com)
-- 💼 [LinkedIn](https://linkedin.com/in/krishna-chandra-dolai)
-- 💻 [GitHub](https://github.com/krishna-chandra-dolai)
+- Career Essentials in Generative AI - Microsoft and LinkedIn (June 2024)
+- Data Science 101 - IBM Cognitive Class (November 2024)
