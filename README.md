@@ -16,7 +16,7 @@ MCA final-semester image-classification project using Python, TensorFlow/Keras, 
 
 ### StudentApi
 
-RESTful CRUD API built with ASP.NET Core Web API (.NET 10), C#, Entity Framework Core with SQLite code-first migrations, AutoMapper, FluentValidation, and Swagger/OpenAPI. It follows a Controller -> Service -> Repository architecture.
+RESTful CRUD API built with ASP.NET Core Web API (.NET 10), C#, Entity Framework Core with SQLite code-first migrations, FluentValidation, and Swagger/OpenAPI. It follows a Controller -> Service -> Repository architecture.
 
 [Repository](https://github.com/krishna-chandra-dolai/StudentApi)
 
